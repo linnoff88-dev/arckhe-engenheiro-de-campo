@@ -1,6 +1,6 @@
 # Engenheiro de campo de IA: a nova profissão e o kit para se preparar
 
-[![Engenheiro de campo: a nova profissão da IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/guia/)
+[![Engenheiro de campo: a nova profissão da IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -129,4 +129,4 @@ python3 -m unittest discover -s tests -v
 
 ## Licença
 
-MIT. Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo).
+MIT. Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/guia/index.html).
