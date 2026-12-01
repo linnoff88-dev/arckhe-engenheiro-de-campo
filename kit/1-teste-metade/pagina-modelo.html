@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Qual metade você tem? · Engenheiro de campo de IA</title>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--card:#16161e;--line:#272730;--tx:#e6e6e6;--mut:#a8a8b3;--amb:#FACC15;--sky:#38bdf8}
-@media (prefers-color-scheme: light){:root{--bg:#faf8f3;--card:#fff;--line:#e5e1d8;--tx:#1c1c22;--mut:#55555f;--amb:#a16207;--sky:#0369a1}}
+:root{--bg:#0a0a14;--card:#1a1a2e;--line:#26263a;--tx:#e6e6e6;--mut:#a8a8b3;--amb:#6C67BD;--sky:#697B93}
+@media (prefers-color-scheme: light){:root{--bg:#faf8f3;--card:#fff;--line:#e5e1d8;--tx:#1c1c22;--mut:#55555f;--amb:#6C67BD;--sky:#697B93}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,sans-serif}
 main{max-width:760px;margin:0 auto;padding:28px 16px 60px}
 h1{font-family:Sora,sans-serif;font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.15;margin:.2em 0}
@@ -64,7 +65,7 @@ document.getElementById('ver').onclick = () => {
     '<div><b>' + DADOS.metades[m].split(':')[0] + '</b>: ' + r.pontos[m] + '/' + r.maximo[m] +
     '<div class="bar"><i style="width:' + (100 * r.pontos[m] / r.maximo[m]) + '%"></i></div></div>').join('') +
     '<h2>' + r.plano.titulo + '</h2><p>' + r.plano.foco + '</p><ol>' + r.plano.passos.map(s => '<li>' + s + '</li>').join('') + '</ol>' +
-    '<p>Os passos estêo no kit: <a href="https://github.com/linnoff88-dev/engenheiro-de-campo">github.com/linnoff88-dev/engenheiro-de-campo</a></p>';
+    '<p>Os passos estêo no kit: <a href="https://github.com/linnoff88-dev/arckhe-engenheiro-de-campo">github.com/linnoff88-dev/arckhe-engenheiro-de-campo</a></p>';
   out.style.display = 'block'; out.scrollIntoView({behavior: 'smooth'});
 };
 </script>
