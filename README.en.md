@@ -129,4 +129,4 @@ python3 -m unittest discover -s tests -v
 
 ## License
 
-MIT. Open and free content from [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. Open and free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
