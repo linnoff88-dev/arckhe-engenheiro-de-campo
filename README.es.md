@@ -1,6 +1,6 @@
 # Ingeniero de campo de IA: la nueva profesión y el kit para prepararte
 
-[![Ingeniero de campo: la nueva profesión de la IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/guia/es/)
+[![Ingeniero de campo: la nueva profesión de la IA](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/guia/)](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

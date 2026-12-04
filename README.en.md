@@ -1,6 +1,6 @@
 # AI forward deployed engineer: the new profession and the kit to get ready
 
-[![AI forward deployed engineer: the new AI profession](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/
+[![AI forward deployed engineer: the new AI profession](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/guia/)](https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
