@@ -12,7 +12,7 @@
 
 Guía completa (qué es, su potencial, formación paso a paso): **https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/guia/es/**
 
-Prueba en el navegador, 3 minutos: **https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/arckhe-/kit/1-teste-metade/teste-metade.html** (en portugués)
+Prueba en el navegador, 3 minutos: **https://linnoff88-dev.github.io/arckhe-engenheiro-de-campo/kit/1-teste-metade/teste-metade.html** (en portugués)
 
 ## Empieza pidiéndoselo a tu IA
 
